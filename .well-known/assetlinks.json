@@ -4,8 +4,9 @@
     "target": {
       "namespace": "android_app",
       "package_name": "com.onlinegames.official",
-      "sha256_cert_fingerprints":
-        ["8D:B0:69:91:C7:FF:AA:DF:61:9C:D1:C5:EB:65:D3:23:72:9D:20:CB:46:84:23:97:92:48:02:B1:02:CA:B6:49"]
+      "sha256_cert_fingerprints": [
+        "04:70:08:D1:36:7A:6E:43:D3:6E:4F:E8:49:AB:48:55:C9:01:BD:40:32:F8:FA:E5:43:47:BE:97:8F:FB:A2:5C"
+      ]
     }
   }
 ]
