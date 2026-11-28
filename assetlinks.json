@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.onlinegames.official",
+      "sha256_cert_fingerprints": [
+        "8D:B0:69:91:C7:FF:AA:DF:61:9C:D1:C5:EB:65:D3:23:72:9D:20:CB:46:84:23:97:92:48:02:B1:02:CA:B6:49"
+      ]
+    }
+  }
+]
