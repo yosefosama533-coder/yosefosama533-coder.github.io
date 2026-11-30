@@ -1,11 +1,14 @@
-[
+
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.onlinegames.official",
       "sha256_cert_fingerprints": [
-        "04:70:08:D1:36:7A:6E:43:D3:6E:4F:E8:49:AB:48:55:C9:01:BD:40:32:F8:FA:E5:43:47:BE:97:8F:FB:A2:5C"
+        "04:70:08:D1:36:7A:6E:43:D3:6E:4F:E8:49:AB:48:55:C9:01:BD:40:32:F8:FA:E5:43:47:BE:97:8F:FB:A2:5C",
+        "B3:A1:D0:CD:41:82:FA:10:58:4A:CD:6A:DD:F4:BE:81:96:D5:B1:14:9F:ED:F7:14:DF:BC:97:3E:38:19:77:81"
       ]
     }
   }
